@@ -1,0 +1,17 @@
+WEBGUARD IA - PASO 7
+
+1. Extrae este ZIP.
+2. Copia 2_Comparador_IA.py dentro de WebGuard_IA/pages (NO en la carpeta principal).
+3. No borres 1_Simulador.py ni ningun archivo anterior.
+4. Abre PowerShell en WebGuard_IA.
+5. Ejecuta: py -m streamlit run app.py
+6. En el menu lateral de Streamlit abre "Comparador IA".
+7. Pulsa "Ejecutar comparacion" y descarga los archivos CSV.
+
+REQUISITOS:
+- evaluacion_experimental.py del Paso 5 en la carpeta principal.
+- src/detector_reglas.py y src/detector_ia.py.
+- resultados/modelo_random_forest.joblib generado por main_paso2.py.
+- streamlit, pandas, numpy y joblib instalados.
+
+Esta pagina no modifica el modelo ni los resultados de los pasos anteriores.

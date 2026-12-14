@@ -1,0 +1,9 @@
+WebGuard IA - Paso 6
+1) Asegurate de que ya funciona el Paso 5 y que existe resultados/modelo_random_forest.joblib.
+2) Copia validacion_paso6.py a WebGuard_IA (junto a evaluacion_experimental.py).
+3) Ejecuta: py validacion_paso6.py
+4) Revisa resultados/experimento_paso6
+
+El script calibra el umbral en 30 semillas de validacion y lo evalua en 30 semillas reservadas diferentes.
+No modifica el modelo ni el simulador.
+Limitacion: utiliza el mismo generador sintetico del Paso 5.

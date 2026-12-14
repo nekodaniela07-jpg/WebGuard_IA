@@ -1,0 +1,4 @@
+﻿metodo,eventos,aciertos,errores,exactitud
+Reglas fijas,7826,6046,1780,0.7725530283669818
+IA original,7826,6383,1443,0.8156146179401993
+IA ajustada,7826,6516,1310,0.8326092512139024

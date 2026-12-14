@@ -1,0 +1,11 @@
+WEBGUARD IA - PASO 3: PANEL STREAMLIT
+
+1. Copia app.py a C:\Users\nekod\Documents\WebGuard_IA\app.py
+2. Verifica que exista resultados\comparacion_ia_reglas.csv (si falta, ejecuta: py main_paso2.py).
+3. En PowerShell, dentro de WebGuard_IA, ejecuta:
+   py -m streamlit run app.py
+4. Se abrirá el panel en tu navegador. Si no se abre, visita http://localhost:8501
+5. Para cerrar, presiona Ctrl+C en la terminal.
+
+No reemplaces main.py, main_paso2.py ni los archivos de src.
+Todos los datos son sintéticos y únicamente sirven para la demostración inicial.

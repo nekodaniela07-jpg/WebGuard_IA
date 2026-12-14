@@ -1,0 +1,8 @@
+PASO 5 - WebGuard IA
+
+1. Copia evaluacion_experimental.py a la carpeta WebGuard_IA, junto a main.py.
+2. Conserva src/ y resultados/modelo_random_forest.joblib.
+3. En PowerShell: py evaluacion_experimental.py
+4. Abre resultados/experimento_paso5 para ver 30 pruebas, promedios y graficas.
+
+NOTA: Son pruebas sinteticas; no son evidencia de eficacia en produccion.

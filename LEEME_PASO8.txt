@@ -1,0 +1,15 @@
+WEBGUARD IA - PASO 8
+
+1. Copia el archivo pages/3_Panel_ExpoCiencias.py dentro de la carpeta pages de tu proyecto.
+2. NO borres ni sustituyas 1_Simulador.py o 2_Comparador_IA.py.
+3. Desde WebGuard_IA, ejecuta:
+   python -m streamlit run app.py
+4. En el menu lateral entra a "Panel ExpoCiencias" y pulsa "Ejecutar comparacion".
+5. Descarga los CSV para guardar evidencia.
+
+Dependencias: streamlit, numpy, pandas, scikit-learn, joblib, plotly.
+El programa reutiliza src/detector_reglas.py, src/detector_ia.py,
+evaluacion_experimental.py y resultados/modelo_random_forest.joblib.
+No modifica ni reentrena el modelo.
+
+ADVERTENCIA: datos sinteticos, no validacion de seguridad en trafico real.

@@ -1,0 +1,4 @@
+﻿comparacion,A_correcto_B_error,A_error_B_correcto,pares_discordantes,p_valor_exacto,alfa,significativo_sin_ajuste,exactitud_A,exactitud_B,p_valor_holm,significativo_holm
+Reglas fijas vs IA original,835,1172,2007,5.585196822526414e-14,0.05,True,0.7725530283669818,0.8156146179401993,1.1170393645052827e-13,True
+Reglas fijas vs IA ajustada,540,1010,1550,3.305432788215303e-33,0.05,True,0.7725530283669818,0.8326092512139024,9.91629836464591e-33,True
+IA original vs IA ajustada,162,295,457,5.041179719506848e-10,0.05,True,0.8156146179401993,0.8326092512139024,5.041179719506848e-10,True

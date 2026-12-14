@@ -1,0 +1,15 @@
+WEBGUARD IA - PASO 4
+
+1. NO crees otra carpeta WebGuard_IA.
+2. Dentro de tu WebGuard_IA crea una carpeta llamada pages (si no existe).
+3. Copia pages/1_Simulador.py dentro de WebGuard_IA/pages/.
+4. Conserva app.py, main.py, main_paso2.py y src/ sin cambios.
+5. En PowerShell, dentro de WebGuard_IA, ejecuta:
+   py -m streamlit run app.py
+6. En el menu lateral de Streamlit, selecciona "Simulador".
+7. Elige escenario, pulsa "Generar y analizar escenario".
+
+Necesitas haber ejecutado antes py main_paso2.py para crear
+resultados/modelo_random_forest.joblib.
+
+Todo es sintetico y local; no hay ataques reales ni conexiones a servidores.

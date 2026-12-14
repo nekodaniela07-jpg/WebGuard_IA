@@ -1,0 +1,11 @@
+WEBGUARD IA - PASO 9
+
+1. Extrae este ZIP.
+2. Copia validacion_paso9.py en WebGuard_IA, al lado de main.py.
+3. Conserva las carpetas src y resultados y el modelo del Paso 2.
+4. Abre la terminal de Visual Studio Code en WebGuard_IA.
+5. Ejecuta: python validacion_paso9.py
+6. Revisa: resultados/experimento_paso9
+
+Esta prueba usa 30 escenarios con un generador sintetico alternativo.
+No es una validacion en trafico real. No altera el modelo ni los pasos previos.

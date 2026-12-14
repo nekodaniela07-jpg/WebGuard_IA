@@ -1,0 +1,4 @@
+﻿Método,TP,FP,FN,TN,Precisión (%),Sensibilidad (%),Tasa FP (%)
+Reglas fijas,19,0,37,118,100.0,33.93,0.0
+Random Forest original,52,9,4,109,85.25,92.86,7.63
+Random Forest ajustado,50,4,6,114,92.59,89.29,3.39

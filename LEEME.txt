@@ -1,0 +1,11 @@
+WEBGUARD IA - PASO 2
+
+1. Copia main_paso2.py a la carpeta WebGuard_IA (junto a main.py).
+2. Copia detector_ia.py dentro de WebGuard_IA/src/.
+3. En PowerShell, desde WebGuard_IA:
+   py -m pip install scikit-learn joblib
+   py main_paso2.py
+
+Se mantienen los archivos del paso 1. El entrenamiento usa escenarios sintéticos
+separados del CSV de evaluación. No se usan las etiquetas como variables de entrada.
+Los resultados son educativos y no prueban eficacia en tráfico real.
